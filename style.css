@@ -1,0 +1,176 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+body{
+    background-color: #0f70da;
+}
+
+#container{
+    /* border: 2PX solid blue; */
+    max-width: 1000px;
+    margin: 5rem auto;
+    background: linear-gradient(90deg, #0278f9 50%, #fff 50%);
+    display: flex;
+    align-items:center;
+    gap: 3rem;
+    padding-block: 1rem;
+    justify-content: space-between;
+    
+}
+
+.formImg{
+    /* border: 2px solid red; */
+    /* flex: 1; */
+    width:47%;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+
+}
+
+.circle{
+    /* border: 2px solid greenyellow; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-inline: 6px;
+}
+
+.circle > img{
+    z-index: 2;
+}
+
+.eclipse{
+    position: absolute;
+
+}
+
+
+
+/* .formImg > .circle{
+
+    width: 2px;
+    height: 20px;
+
+} */
+
+
+
+.formImg > h2{
+    text-align: center;
+    font-size: 18px;
+    width: 370px;
+}
+
+.formImg > img{
+    width: 50%;
+    margin-top: -25rem;
+}
+
+.formWrapper{
+width: 45%;
+margin: auto;
+}
+
+.formTitle{
+    margin-block: 1erm;
+}
+
+.formTitle > h2{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.formInputWrapper{
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 0.7rem;
+}
+
+.inputCard{
+    width: 50%;
+}
+
+.innerInputCard{
+    border-radius: 5px;
+    border: 2px solid #d2d1d1;
+    display: flex;
+    padding-inline: 10px;
+    gap: 10px;
+    align-items: center;
+}
+
+.innerInputCard > input{
+    border:none;
+    width: 100%;
+    padding: 0.25rem 0;
+}
+
+label,
+.pwdlink > h5{
+  font-size: 13px; 
+  font-weight: 400; 
+}
+
+.inputCard > input{
+    border: 2px solid #d1d1d1;
+    width: 100%;
+    outline: none;
+    padding: 0.25rem 0;
+    border-radius: 5px;
+}
+
+.pwdLink{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+   
+.pwdLink > a{
+    text-decoration: none;
+    color: #007aff;
+}
+
+.btnGroup{
+    display: flex;
+    gap: 2rem;
+    margin-block: 1.5rem;
+}
+
+.btnGroup > button{
+    flex: 1;
+    padding: .2rem 1rem;
+    border-radius: 5px;
+    color: #fff;
+}
+
+.btnGroup > button:nth-child(1){
+    background-color: #007aff;
+}
+
+.btnGroup > button:nth-child(2){
+    background-color: #2d3748;
+}
+
+.btnGroup > button > img{
+    gap: 5px;
+    vertical-align: middle;
+    margin-right: 4px;
+    width: 17px;
+    
+
+
+}
+
+
+
+
+
